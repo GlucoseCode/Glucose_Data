@@ -1,0 +1,23 @@
+.gcd{color:#10243a;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;padding:20px;border-radius:24px;
+background:radial-gradient(circle at 8% 4%,#7cc4ff 0,transparent 32%),radial-gradient(circle at 95% 28%,#b9a2ff 0,transparent 30%),radial-gradient(circle at 15% 62%,#7fe3d0 0,transparent 30%),radial-gradient(circle at 85% 94%,#ffc98a 0,transparent 30%),#dce8f5}
+.gcd *{box-sizing:border-box}
+.gcd p{margin:0 0 10px}
+.gcd label{display:inline-block;margin:0 16px 8px 0}
+.gcd input,.gcd select{font:inherit;max-width:100%;padding:8px 10px;border-radius:12px;border:1px solid #fff;background:rgba(255,255,255,.7);color:inherit}
+.gcd .gcd-card{background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.8);border-radius:20px;box-shadow:0 8px 32px rgba(31,60,110,.14);padding:18px;margin:14px 0;overflow-x:auto}
+.gcd .gcd-card h3{margin:0 0 12px;padding:0;font:700 18px/1.3 system-ui,sans-serif;color:inherit}
+.gcd .gcd-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.gcd .gcd-kpis .gcd-card{margin:0}
+.gcd .gcd-kpis b{display:block;font-size:28px;white-space:nowrap}
+.gcd .gcd-bars{display:flex;gap:3px;align-items:flex-end}
+.gcd .gcd-bars>div{flex:1;min-width:30px;text-align:center;font-size:11px}
+.gcd .gcd-bars i{display:block;background:#1d5fa8;border-radius:4px}
+.gcd .gcd-bars i.o{background:#e8a33d}
+.gcd svg{display:block;width:100%;height:260px}
+.gcd .gcd-row{display:grid;grid-template-columns:5.5em 1fr 4.5em;gap:12px;align-items:center;margin:10px 0;white-space:nowrap}
+.gcd .gcd-track{height:16px;border-radius:8px;background:rgba(16,36,58,.09);overflow:hidden}
+.gcd .gcd-track i{display:block;height:100%}
+.gcd .gcd-row b{text-align:right}
+.gcd .gcd-err{color:#8a1c10;font-weight:700}
+.gcd .gcd-note,.gcd .gcd-small{font-size:13px}
+@media(max-width:600px){.gcd{padding:10px;overflow:hidden}.gcd label{display:block;margin-right:0}.gcd input[type=file]{width:100%;min-width:0}.gcd .gcd-card{padding:14px}.gcd .gcd-row{gap:8px;font-size:14px}}
